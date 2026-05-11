@@ -135,17 +135,20 @@ OculoDx/
 ```
 
 ## Screenshots
-- Home Page
-![Home Page](screenshots/Ui1.jpg)
 
-- Preliminary Report and Final Report
+### Home Page
 <p align="center">
-  <img src="screenshots/Ui2.jpg" width="45%">
-  <img src="screenshots/Ui3.jpg" width="45%">
+  <img src="screenshots/Ui1.jpg" width="900">
 </p>
 
-- Downloaded Report PDF
+### Preliminary Report and Final Report
 <p align="center">
-  <img src="screenshots/report1" width="45%">
-  <img src="screenshots/report2" width="45%">
+  <img src="screenshots/report1.png" width="48%">
+  <img src="screenshots/report2.png" width="48%">
+</p>
+
+### Downloaded Report PDF
+<p align="center">
+  <img src="screenshots/Ui2.jpg" width="48%">
+  <img src="screenshots/Ui3.jpg" width="48%">
 </p>
