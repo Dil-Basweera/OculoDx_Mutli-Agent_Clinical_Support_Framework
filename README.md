@@ -1,6 +1,6 @@
-# 👁️ OculoDx — A Multi-Agent Clinical Support Framework for OCT Based Retinal Disease Analysis.
+# 👁️ OculoDx: A Multi-Agent Clinical Support Framework for OCT Based Retinal Disease Analysis.
 
-An end-to-end **Agentic AI pipeline for retinal disease diagnosis and medical report generation using **SwinV2, Explainable AI (XAI), and multi-agent LLM orchestration (LangGraph)**.
+An end-to-end **Agentic AI pipeline for retinal disease diagnosis and medical report generation using** **SwinV2, Explainable AI (XAI), and multi-agent LLM orchestration (LangGraph)**.
 
 This system combines **computer vision, interpretability, and clinical reasoning agents** to generate reliable, explainable, and human-reviewable medical reports.
 
@@ -26,6 +26,7 @@ This system combines **computer vision, interpretability, and clinical reasoning
 ---
 
 ##  System Architecture
+```text
  START
     ├─► SwinV2_Classifier
     └─► XAI_Generator  (Attention Rollout)
@@ -45,7 +46,7 @@ This system combines **computer vision, interpretability, and clinical reasoning
            Director_Agent  (70B final report)
                    ▼
                   END
-
+```
 
 
 
@@ -116,6 +117,8 @@ This system combines **computer vision, interpretability, and clinical reasoning
 
 
 ## 🗂️ Project Structure
+```text
+OculoDx/
 │── assets/ # Reference images (OCT anatomy)
 │── models/ # Trained SwinV2 model
 │── output/ # Generated images
@@ -128,19 +131,20 @@ This system combines **computer vision, interpretability, and clinical reasoning
 │── verify.py # Validation utilities
 │── state.py # Graph state schema
 │── requirements.txt
-│── .env
+└──.env
+```
 
 ## Screenshots
- Home Page
-<img src="screenshots/Ui1.jpg" width="700">
+- Home Page
+![Home Page](screenshots/Ui1.jpg)
 
-Preliminary Report and Final Report
+- Preliminary Report and Final Report
 <p align="center">
   <img src="screenshots/Ui2.jpg" width="45%">
   <img src="screenshots/Ui3.jpg" width="45%">
 </p>
 
-Downloaded Report PDF
+- Downloaded Report PDF
 <p align="center">
   <img src="screenshots/report1" width="45%">
   <img src="screenshots/report2" width="45%">
