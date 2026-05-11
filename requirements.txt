@@ -1,0 +1,29 @@
+# Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+timm>=0.9.12
+
+# LLM / Agent Framework
+langgraph>=0.1.0
+langchain>=0.2.0
+langchain-groq>=0.1.0          
+langchain-core>=0.2.0
+
+# UI
+streamlit>=1.35.0
+
+# Image Processing
+Pillow>=10.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# Environment / Config
+python-dotenv>=1.0.0
+
+# Hallucination Evaluation
+sentence-transformers>=2.7.0
+scikit-learn>=1.3.0
+scipy>=1.11.0

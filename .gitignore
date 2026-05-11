@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+#model
+models/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Outputs
+output/
+results/
+assets/
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
