@@ -138,14 +138,14 @@ OculoDx/
 
 ### Home Page
 <p align="center">
-  <img src="screenshots/Ui0.jpg" width="48%">
-  <img src="screenshots/Ui1.jpg" width="48%">
+  <img src="screenshots/Ui0.png" width="48%">
+  <img src="screenshots/Ui1.png" width="48%">
 </p>
 
 ### Preliminary Report and Final Report
 <p align="center">
-  <img src="screenshots/Ui2.jpg" width="48%">
-  <img src="screenshots/Ui3.jpg" width="48%">
+  <img src="screenshots/Ui2.png" width="48%">
+  <img src="screenshots/Ui3.png" width="48%">
 </p>
 
 ### Downloaded Report PDF
